@@ -37,7 +37,7 @@
   panel.id = 'site-analytics-panel';
   panel.setAttribute('aria-label', 'Настройки аналитики');
   panel.hidden = choice === 'yes' || choice === 'no';
-  panel.innerHTML = '<p>С вашего разрешения Яндекс Метрика считает посещения и переходы по контактам. Для этого она может использовать cookie. Без согласия сайт работает как обычно.</p><div class="site-analytics-actions"><button type="button" data-choice="yes">Разрешить аналитику</button><button type="button" data-choice="no">Без аналитики</button></div>';
+  panel.innerHTML = '<p><strong>Поставить +1 к посещениям?</strong></p><p>Хочу понять, что на сайте пригодилось, а что пора переделать. Если вы не против, Яндекс Метрика учтет ваш визит и клики по кнопкам связи. Она может использовать cookie. Имя, телефон и почту я не спрашиваю.</p><div class="site-analytics-actions"><button type="button" data-choice="yes" aria-label="Да, разрешить аналитику">Да</button><button type="button" data-choice="no" aria-label="Нет, без аналитики">Нет</button></div>';
   document.body.appendChild(panel);
 
   const settings = document.createElement('button');

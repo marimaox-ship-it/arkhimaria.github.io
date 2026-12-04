@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Аудит и доработка сайтов на Tilda | Мария Архипова</title>
+  <meta name="description" content="Разберу, почему сайт на Tilda теряет заявки: проверю аналитику, формы и путь пользователя. Дам план правок и при необходимости внедрю их.">
+  <link rel="canonical" href="https://arkhimaria.ru/services/tilda-audit/">
+  <link rel="icon" href="/favicon.ico">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Аудит и доработка сайтов на Tilda | Мария Архипова">
+  <meta property="og:description" content="Найду, где посетители теряются по дороге к заявке. Проверю формы и аналитику, предложу правки и при необходимости внесу их на сайте.">
+  <meta property="og:url" content="https://arkhimaria.ru/services/tilda-audit/">
+  <meta property="og:image" content="https://arkhimaria.ru/assets/images/og-main.png">
+  <script>try { const t = localStorage.getItem('theme'); document.documentElement.dataset.theme = t === 'light' || t === 'dark' ? t : (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'); } catch {}</script>
+  <script defer src="/assets/analytics.js"></script>
+  <style>
+    :root{color-scheme:dark;--bg:#0b0c10;--surface:#141722;--text:#f0f3f6;--muted:#aab5c2;--line:#303744;--accent:#5eead4;--button:#5eead4;--on-button:#071b19;--wash:rgba(45,212,191,.13)}
+    [data-theme="light"]{color-scheme:light;--bg:#f8fafc;--surface:#fff;--text:#16212b;--muted:#465461;--line:#cbd6dc;--accent:#0f665e;--button:#0f665e;--on-button:#fff;--wash:rgba(15,102,94,.11)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:6rem}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit}button{font:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}p{margin:0 0 1rem}p:last-child{margin-bottom:0}h1,h2,h3{line-height:1.13;margin:0 0 1rem;letter-spacing:-.03em}h1{font-size:clamp(2.2rem,5.5vw,4.35rem)}h2{font-size:clamp(1.7rem,3.8vw,2.7rem)}h3{font-size:1.18rem;letter-spacing:-.015em}strong{font-weight:700}
+    .wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}.top-inner{display:flex;align-items:center;justify-content:space-between;gap:.55rem 1.15rem;min-height:64px}.brand{font-weight:700;text-decoration:none}.nav{display:flex;align-items:center;gap:clamp(.65rem,2vw,1.35rem)}.nav a{font-size:.92rem;color:var(--muted);text-decoration:none}.nav a:hover,.text-link:hover{text-decoration:underline}.theme{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:8px;cursor:pointer;width:2.4rem;height:2.4rem;padding:0}
+    .hero{background:radial-gradient(ellipse at 82% 25%,var(--wash),transparent 58%);padding:clamp(2.75rem,8vw,6.6rem) 0}.hero-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:center;gap:clamp(2rem,6vw,5rem)}.eyebrow{font:700 .78rem/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em;color:var(--accent);margin-bottom:1rem}.lead{font-size:clamp(1.07rem,2vw,1.28rem);color:var(--muted);max-width:60ch}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.65rem 1rem;border-radius:8px;border:1px solid transparent;text-decoration:none;font-weight:700}.btn-main{background:var(--button);color:var(--on-button)}.btn-alt{border-color:var(--line);background:var(--surface)}.btn:hover{filter:brightness(.93)}.text-link{color:var(--accent);font-weight:650;text-underline-offset:.2em}
+    .path,.card,.contact{padding:clamp(1.15rem,3vw,2rem);background:var(--surface);border:1px solid var(--line);border-radius:14px}.path ol,.steps{list-style:none;padding:0;margin:0;counter-reset:step}.path li,.steps li{counter-increment:step;display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.65rem;align-items:baseline;padding:.65rem 0}.path li+li,.steps li+li{border-top:1px solid var(--line)}.path li:before,.steps li:before{content:counter(step,decimal-leading-zero);font:650 .83rem ui-monospace,monospace;color:var(--accent)}.path p:last-child{margin-top:.7rem;font-size:.9rem;color:var(--muted)}
+    .section{padding:clamp(2.5rem,6vw,5rem) 0;border-top:1px solid var(--line)}.section-intro{max-width:64ch;color:var(--muted);margin-bottom:1.4rem}.grid{display:grid;gap:1rem}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.card p,.steps p{color:var(--muted)}.case{display:flex;flex-direction:column;align-items:flex-start}.case img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-radius:8px;margin-bottom:1rem}.case a{margin-top:auto}.case .eyebrow{color:var(--accent)}.case-result{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.15;letter-spacing:-.03em}.case-caption{font-size:.87rem}.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(1rem,5vw,4rem)}.steps strong{display:block}.steps p{margin:0}
+    .faq details{border-bottom:1px solid var(--line);padding:.85rem 0}.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:.65rem 0 .25rem;color:var(--muted)}.contact{background:linear-gradient(130deg,var(--wash),transparent),var(--surface)}.contact p{max-width:62ch}.bottom{border-top:1px solid var(--line);padding:1.25rem 0;color:var(--muted);font-size:.92rem}.bottom .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem}
+    @media(max-width:780px){.hero-grid,.three,.split{grid-template-columns:1fr}.path{max-width:480px}}@media(max-width:520px){.wrap{width:calc(100% - 2rem)}.two{grid-template-columns:1fr}.top-inner{flex-wrap:wrap;padding:.55rem 0}.nav{order:3;flex-basis:100%}.theme{margin-left:auto}.hero{padding-top:2rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/">Мария Архипова</a>
+      <nav class="nav" aria-label="На этой странице"><a href="#work">Что входит</a><a href="#cases">Кейсы</a><a href="#contact">Контакты</a></nav>
+      <button class="theme" type="button" aria-label="Переключить тему">☀️</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Когда трафик есть, а заявок мало</p>
+          <h1>Аудит и доработка сайтов на Tilda</h1>
+          <p class="lead">Найду, где посетители сходят с пути к заявке: не понимают предложение, не доходят до формы или нажимают кнопку, а обращение не попадает в CRM. Покажу, что исправить первым, и при необходимости сама внесу правки на Tilda.</p>
+          <div class="actions"><a class="btn btn-main" href="#contact">Обсудить сайт</a><a class="btn btn-alt" href="#cases">Посмотреть кейсы</a></div>
+        </div>
+        <aside class="path" aria-label="Что проверяю при аудите">
+          <p class="eyebrow">Проверяю по порядку</p>
+          <h2 style="font-size:1.35rem">Путь до заявки</h2>
+          <ol><li>Понятно ли предложение с первого экрана</li><li>Хватает ли аргументов, чтобы обратиться</li><li>Легко ли заполнить форму с телефона</li><li>Доходит ли заявка и верно ли считается</li></ol>
+          <p>Если проблема в форме, первый экран не нужно переделывать ради галочки.</p>
+        </aside>
+      </div>
+    </section>
+    <section class="section" id="work">
+      <div class="wrap">
+        <p class="eyebrow">Что входит в работу</p>
+        <h2>Проверяю не только то, что видно на странице</h2>
+        <div class="grid three">
+          <div class="card"><h3>Страница глазами клиента</h3><p>Первый экран, структура, аргументы, блоки доверия и кнопки. Проверяю, что человек понимает, зачем оставлять заявку и как это сделать с телефона.</p></div>
+          <div class="card"><h3>Формы и передача заявок</h3><p>Проверяю, что форма отправляется, обращение приходит в нужное место, а в аналитике не считается заявкой один только клик по кнопке.</p></div>
+          <div class="card"><h3>Данные и приоритеты</h3><p>Если есть Метрика, Вебвизор или CRM, сопоставляю данные с реальными обращениями. Разделяю подтвержденные проблемы и гипотезы, которые еще надо проверить.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap split">
+        <div><p class="eyebrow">Как работаю</p><h2>От разбора до проверки результата</h2><p class="section-intro">Можно заказать только аудит. Если нужно, продолжу работу и внедрю согласованные правки.</p></div>
+        <ol class="steps">
+          <li><div><strong>Разбираю текущую страницу</strong><p>Уточняю, кто на нее приходит и что для вас считается заявкой. Проверяю страницу, форму и данные, которые уже есть.</p></div></li>
+          <li><div><strong>Даю список правок по приоритету</strong><p>Показываю на конкретных блоках, что мешает, как это поменять и по каким цифрам проверять результат. Без списка из ста пунктов ради отчета.</p></div></li>
+          <li><div><strong>Дорабатываю и проверяю</strong><p>Если берем внедрение, меняю нужные блоки, формы или цели, проверяю их после публикации. Когда хватает данных, сравниваю показатели в сопоставимых периодах или провожу A/B-тест.</p></div></li>
+        </ol>
+      </div>
+    </section>
+    <section class="section" id="cases">
+      <div class="wrap">
+        <p class="eyebrow">Из практики</p><h2>Один travel-проект, два разных сравнения</h2>
+        <div class="grid two">
+          <article class="card case">
+            <p class="eyebrow">До и после доработки</p>
+            <h3 class="case-result">Около +72% к конверсии</h3>
+            <p>Вынесла сильные аргументы выше, усилила блоки доверия и упростила путь к форме. Содержательную часть сохранила: для дорогой поездки людям нужны подробности.</p>
+            <p class="case-caption">Относительный рост в сопоставимых двухнедельных периодах. Это результат конкретного кейса, не прогноз для другого сайта.</p>
+            <a class="text-link" href="/cases/travel-tilda-conversion/">Что изменилось на лендинге →</a>
+          </article>
+          <article class="card case">
+            <p class="eyebrow">A/B-тест двух версий</p>
+            <h3 class="case-result">Короче не значит лучше</h3>
+            <p>Компактный вариант выглядел логичным, но в повторном A/B-тесте более подробная версия дала больше прямых заявок. Показатели поведения и реальные обращения тогда подсказали разные ответы.</p>
+            <a class="text-link" href="/cases/ab-test/">Что показал A/B-тест →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap split faq">
+        <div><p class="eyebrow">Перед стартом</p><h2>Частые вопросы</h2></div>
+        <div>
+          <details><summary>Можно начать, если аналитика еще не настроена?</summary><p>Да. По странице и формам можно выявить явные проблемы. Чтобы понять, дали ли правки прирост, сначала настроим подсчет заявок и соберем исходные данные.</p></details>
+          <details><summary>Можно заказать аудит без внедрения?</summary><p>Да. Получите разбор и список правок с примерами и приоритетами. Их сможете внести вы, ваша команда или я, если решим продолжить.</p></details>
+          <details><summary>От чего зависят сроки и стоимость?</summary><p>От количества страниц, форм и интеграций, состояния аналитики и объема внедрения. После знакомства с сайтом скажу, с чего стоит начать и за какую часть работы есть смысл платить.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="contact">
+      <div class="wrap contact">
+        <p class="eyebrow">Начнем с вашей страницы</p><h2>Где сайт теряет заявки?</h2>
+        <p>Пришлите ссылку, расскажите, откуда приходят посетители и какое действие вы ждете от них. Если пока не знаете, где проблема, так и напишите.</p>
+        <div class="actions">
+          <a class="btn btn-main" href="https://t.me/ArkhiMaria">Написать в Telegram</a>
+          <a class="btn btn-alt" href="https://max.ru/u/f9LHodD0cOIbyM5I6qkOD8eoebfJF6sCIjzU195WIeKnfzPxCQheEeAbpR4">Написать в MAX</a>
+          <a class="text-link" href="mailto:marimaox@gmail.com">Написать на email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bottom"><div class="wrap"><a href="/">Мария Архипова · На главную</a><a href="/blog/">Блог</a></div></footer>
+  <script>
+    const themeButton = document.querySelector('.theme');
+    function syncThemeButton() { const light = document.documentElement.dataset.theme === 'light'; themeButton.textContent = light ? '🌙' : '☀️'; }
+    syncThemeButton();
+    themeButton.addEventListener('click', () => { const t = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'; document.documentElement.dataset.theme = t; try { localStorage.setItem('theme', t); } catch {} syncThemeButton(); });
+  </script>
+</body>
+</html>

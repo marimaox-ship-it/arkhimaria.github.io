@@ -6,6 +6,7 @@
   <title>Блог | Мария Архипова</title>
   <link rel="icon" type="image/x-icon" href="../favicon.ico"> 
   <meta name="description" content="Статьи о маркетинге, автоматизации, ботах, Tilda и продуктовых системах.">
+  <link rel="canonical" href="https://arkhimaria.ru/blog/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
@@ -55,11 +56,11 @@
     
     .section { padding: 90px 0 80px; border-bottom: 1px solid var(--border); }
     .section:last-child { border: none; padding-bottom: 40px; }
-    .section h2 {
+    .section h1 {
       font-size: 2.1rem; font-weight: 600; margin: 0 0 28px;
       position: relative; display: inline-block; line-height: 1.25; color: var(--accent);
     }
-    .section h2::after {
+    .section h1::after {
       content: ''; position: absolute; bottom: -10px; left: 0;
       width: 56px; height: 2px; background: var(--accent-gradient); border-radius: 2px;
     }
@@ -103,8 +104,8 @@
     @media(max-width: 768px) {
       .container { padding: 0 16px; }
       .section { padding: 60px 0 50px; }
-      .section h2 { font-size: 1.65rem; margin-bottom: 20px; }
-      .section h2::after { bottom: -8px; width: 40px; }
+      .section h1 { font-size: 1.65rem; margin-bottom: 20px; }
+      .section h1::after { bottom: -8px; width: 40px; }
       .footer-inner { grid-template-columns: 1fr !important; text-align: center; }
       .site-footer { padding: 40px 0 20px; }
       #back-to-top { bottom: 16px; right: 16px; width: 40px; height: 40px; font-size: 1rem; }
@@ -123,12 +124,12 @@
     <div class="hdr">
       <a href="../" class="logo">← На главную</a>
       <nav class="nav">
-         <a href="../../#competencies">Что делаю</a>
-        <a href="../../#cases">Кейсы</a>
-        <a href="../../#reviews">Отзывы</a>
-        <a href="../../#about">Обо мне</a>
-        <a href="../../#formats">Форматы</a>
-        <a href="../../#contact">Контакты</a>
+         <a href="/#competencies">Что делаю</a>
+        <a href="/#cases">Кейсы</a>
+        <a href="/#reviews">Отзывы</a>
+        <a href="/#about">Обо мне</a>
+        <a href="/#formats">Форматы</a>
+        <a href="/#contact">Контакты</a>
       </nav>
       <div style="display:flex;align-items:center;gap:12px;">
         <button id="themeToggle" class="theme-btn" aria-label="Переключить тему">🌙</button>
@@ -139,12 +140,12 @@
 
   <!-- МОБИЛЬНОЕ МЕНЮ -->
   <div id="mobileMenu" style="position:fixed;top:var(--header-h);left:0;right:0;bottom:0;background:var(--bg);padding:24px 20px;z-index:99;transform:translateX(100%);transition:transform .35s ease;display:flex;flex-direction:column;gap:0;border-top:1px solid var(--border);">
-    <a href="../#competencies" style="font-size:1.15rem;color:var(--text);text-decoration:none;padding:16px 0;border-bottom:1px solid var(--border);">Что делаю</a>
-    <a href="../#cases" style="font-size:1.15rem;color:var(--text);text-decoration:none;padding:16px 0;border-bottom:1px solid var(--border);">Кейсы</a>
-    <a href="../#reviews" style="font-size:1.15rem;color:var(--text);text-decoration:none;padding:16px 0;border-bottom:1px solid var(--border);">Отзывы</a>
-    <a href="../#about" style="font-size:1.15rem;color:var(--text);text-decoration:none;padding:16px 0;border-bottom:1px solid var(--border);">Обо мне</a>
-    <a href="../#formats" style="font-size:1.15rem;color:var(--text);text-decoration:none;padding:16px 0;border-bottom:1px solid var(--border);">Форматы</a>
-    <a href="../#contact" style="font-size:1.15rem;color:var(--text);text-decoration:none;padding:16px 0;border-bottom:1px solid var(--border);">Контакты</a>
+    <a href="/#competencies" style="font-size:1.15rem;color:var(--text);text-decoration:none;padding:16px 0;border-bottom:1px solid var(--border);">Что делаю</a>
+    <a href="/#cases" style="font-size:1.15rem;color:var(--text);text-decoration:none;padding:16px 0;border-bottom:1px solid var(--border);">Кейсы</a>
+    <a href="/#reviews" style="font-size:1.15rem;color:var(--text);text-decoration:none;padding:16px 0;border-bottom:1px solid var(--border);">Отзывы</a>
+    <a href="/#about" style="font-size:1.15rem;color:var(--text);text-decoration:none;padding:16px 0;border-bottom:1px solid var(--border);">Обо мне</a>
+    <a href="/#formats" style="font-size:1.15rem;color:var(--text);text-decoration:none;padding:16px 0;border-bottom:1px solid var(--border);">Форматы</a>
+    <a href="/#contact" style="font-size:1.15rem;color:var(--text);text-decoration:none;padding:16px 0;border-bottom:1px solid var(--border);">Контакты</a>
     <a href="https://t.me/ArkhiMaria" style="color:var(--accent);font-weight:500;border:none;margin-top:10px;padding:16px 0;">Обсудить задачу</a>
   </div>
 
@@ -152,7 +153,7 @@
   <section class="section">
     <div class="container grid">
       <div style="grid-column: 1 / -1;">
-        <h2>Блог</h2>
+        <h1>Блог</h1>
         <p style="color:var(--text-sec); max-width:720px; margin-bottom:32px;">
           Заметки о маркетинге, автоматизации, ботах, Tilda и продуктовых системах.
         </p>
@@ -252,10 +253,10 @@
         <span>Превращаю экспертные продукты в рабочие цифровые системы</span>
       </div>
       <div class="footer-nav">
-        <a href="../#competencies">Что делаю</a>
-        <a href="../#cases">Кейсы</a>
-        <a href="../#reviews">Отзывы</a>
-        <a href="../#contact">Контакты</a>
+        <a href="/#competencies">Что делаю</a>
+        <a href="/#cases">Кейсы</a>
+        <a href="/#reviews">Отзывы</a>
+        <a href="/#contact">Контакты</a>
       </div>
       <!-- <div class="footer-docs">
         <a href="../legal/privacy/">Конфиденциальность</a>

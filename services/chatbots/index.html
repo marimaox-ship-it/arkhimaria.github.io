@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Разработка Telegram- и VK-ботов под ключ | Мария Архипова</title>
+  <meta name="description" content="Разрабатываю чат-боты для клубов, курсов и экспертных программ в Telegram и ВКонтакте. Сценарии, оплата, доступы, напоминания, запуск и передача в работу.">
+  <link rel="canonical" href="https://arkhimaria.ru/services/chatbots/">
+  <link rel="icon" href="/favicon.ico">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Telegram- и VK-боты для клубов и программ | Мария Архипова">
+  <meta property="og:description" content="От сценария до запуска: оплаты, доступы, прохождение программы и напоминания в одном боте.">
+  <meta property="og:url" content="https://arkhimaria.ru/services/chatbots/">
+  <meta property="og:image" content="https://arkhimaria.ru/assets/images/og-main.png">
+  <script>try { const t = localStorage.getItem('theme'); document.documentElement.dataset.theme = t === 'light' || t === 'dark' ? t : (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'); } catch {}</script>
+  <script defer src="/assets/analytics.js"></script>
+  <style>
+    :root{color-scheme:dark;--bg:#0b0c10;--surface:#141722;--text:#f0f3f6;--muted:#aab5c2;--line:#303744;--accent:#5eead4;--button:#5eead4;--on-button:#071b19;--wash:rgba(45,212,191,.13)}
+    [data-theme="light"]{color-scheme:light;--bg:#f8fafc;--surface:#fff;--text:#16212b;--muted:#465461;--line:#cbd6dc;--accent:#0f665e;--button:#0f665e;--on-button:#fff;--wash:rgba(15,102,94,.11)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:6rem}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit}button{font:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}p{margin:0 0 1rem}p:last-child{margin-bottom:0}h1,h2,h3{line-height:1.13;margin:0 0 1rem;letter-spacing:-.03em}h1{font-size:clamp(2.2rem,5.5vw,4.35rem)}h2{font-size:clamp(1.7rem,3.8vw,2.7rem)}h3{font-size:1.18rem;letter-spacing:-.015em}strong{font-weight:700}
+    .wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}.top-inner{display:flex;align-items:center;justify-content:space-between;gap:.55rem 1.15rem;min-height:64px}.brand{font-weight:700;text-decoration:none}.nav{display:flex;align-items:center;gap:clamp(.65rem,2vw,1.35rem)}.nav a{font-size:.92rem;color:var(--muted);text-decoration:none}.nav a:hover,.text-link:hover{text-decoration:underline}.theme{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:8px;cursor:pointer;width:2.4rem;height:2.4rem;padding:0}
+    .hero{background:radial-gradient(ellipse at 82% 25%,var(--wash),transparent 58%);padding:clamp(2.75rem,8vw,6.6rem) 0}.hero-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:center;gap:clamp(2rem,6vw,5rem)}.eyebrow{font:700 .78rem/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em;color:var(--accent);margin-bottom:1rem}.lead{font-size:clamp(1.07rem,2vw,1.28rem);color:var(--muted);max-width:60ch}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.65rem 1rem;border-radius:8px;border:1px solid transparent;text-decoration:none;font-weight:700}.btn-main{background:var(--button);color:var(--on-button)}.btn-alt{border-color:var(--line);background:var(--surface)}.btn:hover{filter:brightness(.93)}.text-link{color:var(--accent);font-weight:650;text-underline-offset:.2em}
+    .path,.card,.contact{padding:clamp(1.15rem,3vw,2rem);background:var(--surface);border:1px solid var(--line);border-radius:14px}.path ol,.steps{list-style:none;padding:0;margin:0;counter-reset:step}.path li,.steps li{counter-increment:step;display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.65rem;align-items:baseline;padding:.65rem 0}.path li+li,.steps li+li{border-top:1px solid var(--line)}.path li:before,.steps li:before{content:counter(step,decimal-leading-zero);font:650 .83rem ui-monospace,monospace;color:var(--accent)}.path p:last-child{margin-top:.7rem;font-size:.9rem;color:var(--muted)}
+    .section{padding:clamp(2.5rem,6vw,5rem) 0;border-top:1px solid var(--line)}.section-intro{max-width:64ch;color:var(--muted);margin-bottom:1.4rem}.grid{display:grid;gap:1rem}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.card p,.steps p{color:var(--muted)}.case{display:flex;flex-direction:column;align-items:flex-start}.case img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-radius:8px;margin-bottom:1rem}.case a{margin-top:auto}.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(1rem,5vw,4rem)}.steps strong{display:block}.steps p{margin:0}
+    .faq details{border-bottom:1px solid var(--line);padding:.85rem 0}.faq summary{font-weight:700;cursor:pointer}.faq details p{margin:.65rem 0 .25rem;color:var(--muted)}.contact{background:linear-gradient(130deg,var(--wash),transparent),var(--surface)}.contact p{max-width:62ch}.bottom{border-top:1px solid var(--line);padding:1.25rem 0;color:var(--muted);font-size:.92rem}.bottom .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem}
+    @media(max-width:780px){.hero-grid,.three,.split{grid-template-columns:1fr}.path{max-width:480px}}@media(max-width:520px){.wrap{width:calc(100% - 2rem)}.two{grid-template-columns:1fr}.top-inner{flex-wrap:wrap;padding:.55rem 0}.nav{order:3;flex-basis:100%}.theme{margin-left:auto}.hero{padding-top:2rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/">Мария Архипова</a>
+      <nav class="nav" aria-label="На этой странице"><a href="#work">Что входит</a><a href="#cases">Кейсы</a><a href="#contact">Контакты</a></nav>
+      <button class="theme" type="button" aria-label="Переключить тему">☀️</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Для экспертов, клубов и онлайн-школ</p>
+          <h1>Разработка Telegram- и VK-ботов под ключ</h1>
+          <p class="lead">Перенесу ваш клуб или программу в бот. Участники смогут оплатить участие, получить доступ и проходить материалы, а вам не придется вручную выдавать доступ и напоминать о каждом занятии.</p>
+          <div class="actions"><a class="btn btn-main" href="#contact">Обсудить задачу</a><a class="btn btn-alt" href="#cases">Посмотреть кейсы</a></div>
+        </div>
+        <aside class="path" aria-label="Пример сценария клубного бота">
+          <p class="eyebrow">Как это выглядит</p>
+          <h2 style="font-size:1.35rem">Путь участника клуба</h2>
+          <ol><li>Знакомится с программой</li><li>Выбирает тариф и оплачивает</li><li>Получает доступ к материалам</li><li>Получает напоминание о продлении</li></ol>
+          <p>Это пример. Сценарий зависит от вашего продукта.</p>
+        </aside>
+      </div>
+    </section>
+    <section class="section" id="work">
+      <div class="wrap">
+        <p class="eyebrow">Что можно автоматизировать</p>
+        <h2>Одна задача или весь путь участника</h2>
+        <div class="grid three">
+          <div class="card"><h3>Платный клуб или подписка</h3><p>Демо-доступ, выбор тарифа, оплата, выдача доступа и напоминания о продлении.</p></div>
+          <div class="card"><h3>Курс или закрытая программа</h3><p>Выдача уроков по расписанию или после задания, ответы участников, напоминания и сохранение прогресса.</p></div>
+          <div class="card"><h3>Доработка существующего бота</h3><p>Разберу, где люди теряются, и исправлю конкретный участок: меню, путь к оплате, выдачу доступа или напоминания.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap split">
+        <div><p class="eyebrow">Как работаю</p><h2>От сценария до запуска</h2><p class="section-intro">Сначала решаем, что бот должен делать для участника и что остается за командой.</p></div>
+        <ol class="steps">
+          <li><div><strong>Разбираю задачу</strong><p>Смотрю материалы, аудиторию и текущий процесс. Выбираем платформу и определяем, что нужно в первой версии.</p></div></li>
+          <li><div><strong>Проектирую и собираю</strong><p>Описываю основной сценарий и развилки. Настраиваю нужные интеграции, уведомления и события для аналитики.</p></div></li>
+          <li><div><strong>Проверяю и передаю</strong><p>Прохожу путь участника, в том числе если оплата не прошла или доступ закончился. Показываю, как обновлять материалы и управлять ботом.</p></div></li>
+        </ol>
+      </div>
+    </section>
+    <section class="section" id="cases">
+      <div class="wrap">
+        <p class="eyebrow">Из практики</p><h2>Два проекта, две разные задачи</h2>
+        <div class="grid two">
+          <article class="card case">
+            <img src="/assets/images/szs.webp" width="640" height="360" loading="lazy" alt="Экраны клубного бота для эксперта в нише здоровья">
+            <h3>Платный клуб и две закрытые программы</h3>
+            <p>Связала демо-доступ, библиотеку практик, оплаты, доступы, рассылки и напоминания. Команда получила систему, которую можно обновлять и анализировать.</p>
+            <a class="text-link" href="/cases/bots-infrastructure/">Как устроена система клуба →</a>
+          </article>
+          <article class="card case">
+            <img src="/assets/images/opora.webp" width="640" height="360" loading="lazy" alt="Экраны Telegram-бота с 28-дневной программой">
+            <h3>28-дневная программа в Telegram</h3>
+            <p>Собрала платные доступы, прохождение по шагам, напоминания, баллы и сохранение прогресса. Протестировала и передала бота автору.</p>
+            <a class="text-link" href="/cases/telegram-bot-product/">Как собрана программа →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap split faq">
+        <div><p class="eyebrow">Перед стартом</p><h2>Частые вопросы</h2></div>
+        <div>
+          <details><summary>Что выбрать: Telegram или ВКонтакте?</summary><p>Начнем с того, где уже есть ваша аудитория и как вы принимаете оплату. Сравним, какой путь получится на каждой площадке, и выберем ту, где человеку проще вступить и начать.</p></details>
+          <details><summary>Обязательно ли разрабатывать бота с нуля?</summary><p>Нет. Если бот уже работает, можно сначала разобрать сценарий и доработать то, что мешает людям дойти до оплаты или материалов.</p></details>
+          <details><summary>От чего зависят сроки и стоимость?</summary><p>От количества сценариев, способов оплаты и выдачи доступов, интеграций и переноса материалов. После разбора задачи скажу, что стоит делать в первую очередь и что можно отложить.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="contact">
+      <div class="wrap contact">
+        <p class="eyebrow">Обсудим ваш проект</p><h2>Что бот должен взять на себя?</h2>
+        <p>Напишите, что у вас уже есть и как сейчас люди оплачивают участие и получают материалы. Если работаете пока вручную, это тоже подходящая точка старта.</p>
+        <div class="actions">
+          <a class="btn btn-main" href="https://t.me/ArkhiMaria">Написать в Telegram</a>
+          <a class="btn btn-alt" href="https://max.ru/u/f9LHodD0cOIbyM5I6qkOD8eoebfJF6sCIjzU195WIeKnfzPxCQheEeAbpR4">Написать в MAX</a>
+          <a class="text-link" href="mailto:marimaox@gmail.com">Написать на email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bottom"><div class="wrap"><a href="/">Мария Архипова · На главную</a><a href="/blog/">Блог</a></div></footer>
+  <script>
+    const themeButton = document.querySelector('.theme');
+    function syncThemeButton() { const light = document.documentElement.dataset.theme === 'light'; themeButton.textContent = light ? '🌙' : '☀️'; }
+    syncThemeButton();
+    themeButton.addEventListener('click', () => { const t = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'; document.documentElement.dataset.theme = t; try { localStorage.setItem('theme', t); } catch {} syncThemeButton(); });
+  </script>
+</body>
+</html>

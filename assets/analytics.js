@@ -25,6 +25,8 @@
   style.textContent = [
     '.site-analytics-panel{box-sizing:border-box;position:fixed;z-index:10001;right:1rem;bottom:1rem;left:1rem;margin-left:auto;max-width:31rem;padding:1rem 1.2rem;background:#fff;color:#161b22;border:1px solid #bac3c9;border-radius:12px;box-shadow:0 6px 24px #0003;font:15px/1.5 system-ui,sans-serif}',
     '.site-analytics-panel[hidden]{display:none!important}',
+    '.site-analytics-heading{display:flex;align-items:center;gap:.65rem;margin-bottom:.5rem;font-size:1.07rem;line-height:1.25}',
+    '.site-analytics-heading img{display:block;width:48px;height:48px;flex:0 0 48px;object-fit:contain}',
     '.site-analytics-panel p{margin:0 0 .75rem}',
     '.site-analytics-actions{display:flex;flex-wrap:wrap;gap:.5rem}',
     '.site-analytics-panel button{cursor:pointer;background:#fff;color:#161b22;border:1px solid #66727d;border-radius:6px;padding:.55rem .8rem;font:inherit}',
@@ -37,7 +39,7 @@
   panel.id = 'site-analytics-panel';
   panel.setAttribute('aria-label', 'Настройки аналитики');
   panel.hidden = choice === 'yes' || choice === 'no';
-  panel.innerHTML = '<p><strong>Поставить +1 к посещениям или вы тут инкогнито? 😉</strong></p><p>Яндекс Метрика учтет визит и клики по контактам. Она может использовать cookie. Без нее сайт работает как обычно.</p><div class="site-analytics-actions"><button type="button" data-choice="yes" aria-label="Да, разрешить аналитику">Да</button><button type="button" data-choice="no" aria-label="Нет, без аналитики">Нет</button></div>';
+  panel.innerHTML = '<div class="site-analytics-heading"><img src="/assets/images/zimnyaya-kormushka.webp" width="48" height="48" alt=""><strong>Покрошите печеньки голубям? 😄</strong></div><p>Голубям крошки, Яндекс Метрике куки для статистики визитов и кликов. Без них сайт работает как обычно.</p><div class="site-analytics-actions"><button type="button" data-choice="yes" aria-label="Да, разрешить аналитику">Да</button><button type="button" data-choice="no" aria-label="Нет, без аналитики">Нет</button></div>';
   document.body.appendChild(panel);
 
   const settings = document.createElement('button');

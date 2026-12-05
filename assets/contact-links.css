@@ -1,0 +1,6 @@
+.contact-pair{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;max-width:100%}
+.contact-pair>a{min-height:44px;max-width:100%;white-space:normal;text-align:center;justify-content:center}
+.contact-pair-space,.contact-pair-menu{margin-top:1rem}
+.contact-pair-menu>a{padding:.6rem .9rem}
+#mobileMenu:has(.contact-pair-menu){overflow-y:auto}
+.contact-pair-center{justify-content:center}
